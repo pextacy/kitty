@@ -1,6 +1,6 @@
 {
   "_comment": "Kitty deploy config. Paths are permanent on mainnet: the owner confirms 'namespace' before any deploy. Package paths are gno.land/p/<namespace>/settle and gno.land/r/<namespace>/kitty. The source tree uses the placeholder namespace 'kitty'; scripts/deploy.sh rewrites it.",
-  "namespace": "",
+  "namespace": "g14gtf8hpxvcle0nz7eeed43vv3ejzmu66lvqw0l",
   "sourceNamespace": "kitty",
   "packages": ["p/settle", "r/kitty"],
   "networks": {
