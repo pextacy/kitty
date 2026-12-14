@@ -1,0 +1,5 @@
+# Planning notes and the video shot list stay local.
+docs/
+DEMO.md
+.DS_Store
+.claude/

@@ -1,0 +1,30 @@
+{
+  "_comment": "Kitty deploy config. Paths are permanent on mainnet: the owner confirms 'namespace' before any deploy. Package paths are gno.land/p/<namespace>/settle and gno.land/r/<namespace>/kitty. The source tree uses the placeholder namespace 'kitty'; scripts/deploy.sh rewrites it.",
+  "namespace": "",
+  "sourceNamespace": "kitty",
+  "packages": ["p/settle", "r/kitty"],
+  "networks": {
+    "dev": {
+      "chainId": "dev",
+      "remote": "127.0.0.1:26657",
+      "gnoweb": "http://127.0.0.1:8888"
+    },
+    "testnet": {
+      "chainId": "onyx-1",
+      "remote": "https://rpc.onyx.testnets.gno.land:443",
+      "gnoweb": "https://onyx.testnets.gno.land",
+      "faucet": "https://faucet.gno.land",
+      "gpas": "https://gpas.latest.testnets.gno.land"
+    },
+    "mainnet": {
+      "chainId": "gnoland-1",
+      "remote": "https://rpc.gno.land:443",
+      "gnoweb": "https://gno.land"
+    }
+  },
+  "deploy": {
+    "gasFee": "700000ugnot",
+    "gasWanted": "700000000",
+    "maxDeposit": "30000000ugnot"
+  }
+}
