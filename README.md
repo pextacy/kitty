@@ -11,7 +11,7 @@ The settle-up maths ships as a separate pure package, `p/<ns>/settle`, that any 
 | What | Link |
 |---|---|
 | Source | https://github.com/pextacy/kitty |
-| Demo video | _coming soon_ |
+| Demo video | https://youtu.be/jlttMP-quGw |
 | Mainnet | _deploying_ |
 | Testnet (Onyx) | https://onyx.testnets.gno.land/r/g14gtf8hpxvcle0nz7eeed43vv3ejzmu66lvqw0l/kitty |
 | Home | `<gnoweb>/r/<ns>/kitty` |
